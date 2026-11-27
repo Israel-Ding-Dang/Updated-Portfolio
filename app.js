@@ -54,7 +54,7 @@
       if (!a) return;
       var href = a.getAttribute("href") || "";
       if (a.target === "_blank" || e.metaKey || e.ctrlKey || e.shiftKey) return;
-      if (!/\.html($|#)/.test(href) && href !== "index.html") return;
+      if (!/\.html($|#)/.test(href) && href !== "index.html" && href !== "/") return;
       if (href.indexOf("http") === 0 || href.indexOf("#") === 0 || href.indexOf("mailto:") === 0) return;
       e.preventDefault();
       document.body.classList.add("page-exit");
